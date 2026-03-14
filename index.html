@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>安徽同发集团 - 专业管道配件服务商</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- 引入阿里普惠体（替换默认字体，更有设计感） -->
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Alibaba+PuHuiTi+2&family=Noto+Sans+SC:wght@400;500;600;700&display=swap');
+  </style>
+</head>
+<body>
+ <!-- 导航栏（和原页面一致，无额外内容） -->
+<nav class="main-nav">
+  <div class="nav-container">
+    <div class="logo">安徽同发集团</div>
+    <ul class="nav-menu">
+      <li><a href="#intro">企业简介</a></li>
+      <li><a href="#info">基本信息</a></li>
+     <li class="nav-item"><a href="#product-gallery">产品介绍</a></li>
+      <!-- 新增：产品介绍导航项 -->
+       <li><a href="#map">企业地址</a></li>
+      <li class="nav-item"><a href="#contact">在线联系</a></li>
+    </ul>
+  </div>
+</nav>
+
+  <!-- 顶部Banner -->
+  <div class="header-banner">
+    <img src="top.jpg" alt="安徽同发集团厂房实景">
+    <div class="update-time">最近更新时间: 2026-03-06 14:51:49</div>
+  </div>
+
+  <!-- 企业简介（丰富内容） -->
+  <div class="intro-card" id="intro">
+    <h2><i class="fa fa-bookmark" aria-hidden="true"></i> 企业简介</h2>
+    <p>安徽同发集团是一家集研发、生产、销售、服务于一体的专业管道配件制造企业，深耕行业20余年，拥有先进的生产设备和专业的技术团队。</p>
+    <p>主营产品涵盖哈夫节、开孔机、割管机、管卡、抢修剂等系列，产品广泛应用于市政工程、给排水、燃气输送等领域，畅销全国并出口海外，深受客户信赖。</p>
+    <p>集团始终坚持「品质为本，客户至上」的经营理念，致力于为客户提供高品质的产品和一站式的解决方案。</p>
+  </div>
+
+  <!-- 基本信息（突出联系方式） -->
+  <!-- 核心联系信息（从上到下排版：企业名称→联系人→注册地址→注册日期→省份→城市） -->
+<div class="info-card" id="info">
+  <h3>核心联系信息</h3>
+  <!-- 取消网格布局，改为纯上下排列 -->
+  <div class="info-list">
+    <!-- 1. 企业名称 -->
+    <div class="info-item highlight">
+      <span class="info-label">企业名称</span>
+      <span class="info-value">安徽同发集团公司</span>
+    </div>
+    <!-- 2. 联系人 -->
+    <div class="info-item highlight">
+      <span class="info-label">联系人</span>
+      <span class="info-value">唐经理</span>
+    </div>
+    <!-- 3. 注册地址 -->
+    <div class="info-item highlight">
+      <span class="info-label">注册地址</span>
+      <span class="info-value">安徽省安庆市</span>
+    </div>
+    <!-- 4. 注册日期 -->
+    <div class="info-item highlight">
+      <span class="info-label">注册日期</span>
+      <span class="info-value">1994年</span>
+    </div>
+    <!-- 5. 省份 -->
+    <div class="info-item highlight">
+      <span class="info-label">省份</span>
+      <span class="info-value">辽宁</span>
+    </div>
+    <!-- 6. 城市 -->
+    <div class="info-item highlight">
+      <span class="info-label">城市</span>
+      <span class="info-value">抚顺望花区</span>
+    </div>
+  </div>
+</div>
+<!-- 产品介绍 - 纯图片无文字 -->
+<section class="product-photo-section">
+  <div class="container">
+    <h2 class="section-title">产品介绍</h2>
+    <div class="product-photo-box">
+      <div class="product-img"><img src="tp.jpg" alt=""></div>
+      <div class="product-img"><img src="tp2.jpg" alt=""></div>
+          </div>
+  </div>
+</section>
+  <!-- 企业地址区块（显示具体地址文字 + 图片还原原始大小） -->
+<div class="map-area" id="map">
+  <!-- 新增地址文字展示 -->
+  <div class="address-text">
+    <span class="address-label">企业地址：</span>
+    <span class="address-value">辽宁省抚顺市望花区水木山城</span>
+  </div>
+  <!-- 图片还原原始大小（移除固定高度，恢复默认） -->
+  <img src="map.jpg" alt="水木山城位置地图">
+</div>
+
+  <!-- 联系方式区域（突出显示） -->
+  <div class="contact-card" id="contact">
+    <h3><i class="fa fa-comments" aria-hidden="true"></i> 快速联系我们</h3>
+    <div class="btn-group">
+      <a href="tel:138XXXX8888" class="contact-btn phone-btn">
+        <i class="fa fa-phone-square" aria-hidden="true"></i> 拨打电话
+      </a>
+      <button class="contact-btn wx-btn" onclick="showWechatQR()">
+        <i class="fa fa-weixin" aria-hidden="true"></i> 微信联系
+      </button>
+    </div>
+   </div>
+
+  <!-- 二维码弹窗 -->
+  <div id="qrModal">
+    <div class="qr-content">
+      <img src="wx.jpg" alt="微信二维码">
+      <p>扫码添加唐经理微信</p>
+      <button class="close-btn" onclick="closeWechatQR()"><i class="fa fa-times" aria-hidden="true"></i> 关闭</button>
+    </div>
+  </div>
+
+  <script>
+    // 显示二维码弹窗
+    function showWechatQR() {
+      document.getElementById('qrModal').style.display = 'flex';
+    }
+    // 关闭二维码弹窗
+    function closeWechatQR() {
+      document.getElementById('qrModal').style.display = 'none';
+    }
+    // 点击弹窗外部关闭
+    document.getElementById('qrModal').addEventListener('click', function(e) {
+      if (e.target === this) {
+        this.style.display = 'none';
+      }
+    });
+    // 导航栏滚动高亮
+    window.addEventListener('scroll', function() {
+      const sections = document.querySelectorAll('section, .intro-card, .info-card, .map-area, .contact-card');
+      const navLinks = document.querySelectorAll('.nav-menu a');
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        if (pageYOffset >= (sectionTop - 100)) {
+          current = section.getAttribute('id');
+        }
+      });
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href').includes(current)) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
